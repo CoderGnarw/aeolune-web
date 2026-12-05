@@ -36,8 +36,8 @@ Every push to `main` deploys automatically.
 - `https://aeolune.com/download` goes to the latest GitHub release (installer).
 - `https://aeolune.com/github` goes to the source code.
 
-The download buttons point to `https://github.com/CoderGnarw/Aeolune/releases/latest`. That page only exists once a release has been published, so push a tag like `v2.0.0` in the Aeolune repo.
+The download buttons point to `https://github.com/CoderGnarw/Aeolune/releases/latest`. That page only exists once a release has been published, so push a tag like `v2.0.1` in the Aeolune repo.
 
 ## Updating for a new version
-The version number appears as text in `index.html` and `de/index.html`: search for `2.0.0` (hero, final call to action, JSON-LD).
+The version number appears as text in `index.html` and `de/index.html`: search for `2.0.1` (hero, final call to action, JSON-LD).
 The download links always point to the *latest* release and don't need to change.
